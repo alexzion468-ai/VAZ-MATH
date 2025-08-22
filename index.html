@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laboratório de Matemática VAZ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Laboratório de Matemática <span class="vaz">VAZ</span></h1>
+            <p>Responda as 30 questões de matemática. Você tem 30 segundos para cada questão!</p>
+        </header>
+        <div class="lab-box">
+            <div class="question-box">
+                <span id="question-number">Questão 1/30</span>
+                <div id="question"></div>
+            </div>
+            <div class="answer-box">
+                <input type="text" id="answer" placeholder="Sua resposta...">
+                <button id="submit">Responder</button>
+            </div>
+            <div class="timer">
+                <span id="timer">30</span> segundos restantes
+            </div>
+            <div id="feedback"></div>
+        </div>
+        <footer>
+            <p>Desenvolvido por VAZ &copy; 2025</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
